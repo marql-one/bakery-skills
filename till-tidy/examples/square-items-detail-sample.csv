@@ -1,0 +1,1478 @@
+Date,Time,Time Zone,Category,Item,Qty,Price Point Name,Gross Sales,Location,Dining Option
+2026-11-23,07:00:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-23,07:01:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,07:03:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,07:05:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-23,07:07:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,07:10:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-23,07:14:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-23,07:15:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-23,07:16:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-23,07:16:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-23,07:19:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-23,07:25:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-23,07:27:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-23,07:29:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-23,07:29:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-23,07:30:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-23,07:30:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,07:31:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-23,07:36:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-23,07:36:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-23,07:37:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,07:40:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-23,07:48:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,07:52:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,07:53:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-23,07:56:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-23,07:57:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-23,07:58:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-23,08:04:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-23,08:05:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,08:07:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-23,08:09:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-23,08:09:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-23,08:09:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-23,08:12:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-23,08:14:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-23,08:14:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,08:16:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-23,08:17:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-23,08:17:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-23,08:22:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-23,08:23:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-23,08:23:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-23,08:24:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,08:26:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-23,08:27:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-23,08:27:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-23,08:29:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-23,08:31:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,08:33:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-23,08:37:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-23,08:40:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-23,08:40:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-23,08:42:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-23,08:42:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-23,08:42:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,08:45:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-23,08:45:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-23,08:45:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-23,08:46:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-23,08:48:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-23,08:51:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,08:52:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-23,08:55:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-23,08:58:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,08:59:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Station Road,To Go
+2026-11-23,09:01:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-23,09:01:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,09:01:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-23,09:01:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-23,09:02:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,09:03:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-23,09:05:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-23,09:05:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-23,09:08:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-23,09:09:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-23,09:12:00,Europe/London,Bakery,Pain Au Chocolate,1,Regular,£2.50,Station Road,To Go
+2026-11-23,09:15:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,09:21:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,09:22:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,09:25:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-23,09:25:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-23,09:26:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-23,09:27:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-23,09:28:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-23,09:30:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,09:32:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-23,09:33:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-23,09:33:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-23,09:35:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,09:37:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-23,09:39:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-23,09:40:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-23,09:41:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,09:42:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,09:43:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-23,09:47:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-23,09:48:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-23,09:50:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-23,09:58:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,10:02:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold) Copy,2,Regular,£6.40,Mill Lane,To Go
+2026-11-23,10:03:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-23,10:04:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-23,10:04:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,10:05:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-23,10:05:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-23,10:05:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,10:07:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-23,10:14:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-23,10:14:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,10:18:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,10:18:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,10:20:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-23,10:21:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-23,10:25:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-23,10:26:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-23,10:28:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-23,10:28:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-23,10:30:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,10:31:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-23,10:31:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-23,10:32:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-23,10:33:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,10:35:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-23,10:43:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Station Road,To Go
+2026-11-23,10:44:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-23,10:49:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-23,10:51:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-23,10:52:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-23,10:54:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-23,11:00:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-23,11:01:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-23,11:03:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-23,11:03:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-23,11:07:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,11:13:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-23,11:15:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,11:15:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-23,11:17:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-23,11:25:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-23,11:26:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-23,11:27:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-23,11:27:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-23,11:29:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-23,11:31:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,11:31:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,11:33:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,11:34:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-23,11:36:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-23,11:37:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-23,11:39:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-23,11:43:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-23,11:45:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-23,11:46:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-23,11:49:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-23,11:52:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-23,11:52:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,11:54:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-23,11:57:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-23,11:59:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-23,12:03:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-23,12:08:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-23,12:08:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-23,12:11:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-23,12:13:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,12:16:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-23,12:17:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-23,12:23:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-23,12:28:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,12:33:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-23,12:35:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-23,12:38:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-23,12:38:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-23,12:40:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-23,12:47:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-23,12:51:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,13:03:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-23,13:05:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-23,13:06:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-23,13:06:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-23,13:09:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-23,13:13:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-23,13:28:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-23,13:29:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,13:32:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-23,13:34:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-23,13:36:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-23,13:37:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-23,13:42:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-23,13:46:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,13:47:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,13:48:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-23,13:49:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-23,13:50:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,14:00:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-23,14:06:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-23,14:09:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-23,14:11:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-23,14:16:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-23,14:16:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,14:30:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-23,14:31:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-23,14:42:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,14:42:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-23,14:49:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-23,14:49:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-23,14:51:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-23,14:51:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-23,15:08:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-23,15:12:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-23,15:15:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-23,15:18:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Station Road,To Go
+2026-11-23,15:19:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-23,15:23:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-23,15:25:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-23,15:28:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-23,15:32:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-23,15:39:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-23,15:41:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-23,15:42:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-23,15:49:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-23,15:58:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-24,07:00:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,07:00:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,07:01:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-24,07:02:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-24,07:03:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,07:05:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-24,07:06:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-24,07:06:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-24,07:08:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-24,07:11:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-24,07:11:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,07:16:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-24,07:16:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-24,07:20:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-24,07:20:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-24,07:23:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-24,07:25:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-24,07:31:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-24,07:38:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-24,07:41:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-24,07:41:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-24,07:42:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-24,07:47:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-24,07:50:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-24,07:52:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-24,07:58:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-24,08:01:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-24,08:02:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-24,08:03:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,08:03:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-24,08:04:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-24,08:05:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-24,08:06:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-24,08:06:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-24,08:07:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-24,08:08:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-24,08:09:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-24,08:12:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-24,08:14:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-24,08:15:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-24,08:16:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-24,08:17:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,08:24:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-24,08:24:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-24,08:24:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-24,08:24:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-24,08:27:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-24,08:28:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-24,08:28:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-24,08:30:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-24,08:35:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-24,08:35:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,08:39:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-24,08:39:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,08:41:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,08:45:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-24,08:49:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-24,08:51:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-24,08:52:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,08:52:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-24,08:53:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-24,08:57:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-24,08:59:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-24,08:59:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-24,09:00:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-24,09:01:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-24,09:02:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-24,09:04:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-24,09:06:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-24,09:07:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-24,09:08:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-24,09:12:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,09:15:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-24,09:17:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-24,09:21:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-24,09:22:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-24,09:22:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-24,09:24:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-24,09:25:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,09:26:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-24,09:26:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-24,09:26:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-24,09:26:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-24,09:26:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-24,09:30:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,09:38:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-24,09:40:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-24,09:40:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,09:41:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-24,09:43:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-24,09:47:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,09:47:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-24,09:48:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,09:50:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-24,09:57:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-24,09:59:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,09:59:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-24,09:59:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-24,10:00:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,10:01:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,10:02:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-24,10:02:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-24,10:03:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,10:04:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-24,10:04:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-24,10:07:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-24,10:11:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,10:13:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-24,10:15:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-24,10:16:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-24,10:19:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-24,10:19:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,10:19:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-24,10:21:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-24,10:22:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-24,10:23:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,10:23:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-24,10:24:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,10:26:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-24,10:27:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-24,10:27:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-24,10:28:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,10:29:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-24,10:30:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,10:35:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-24,10:35:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-24,10:36:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,10:37:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-24,10:39:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-24,10:43:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-24,10:45:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-24,10:51:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-24,10:53:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-24,10:55:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-24,10:56:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-24,10:57:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-24,10:58:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-24,11:08:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,11:08:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-24,11:09:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-24,11:12:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-24,11:12:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-24,11:14:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,11:22:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-24,11:30:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-24,11:33:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-24,11:34:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-24,11:35:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-24,11:40:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-24,11:41:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-24,11:48:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,11:52:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-24,11:52:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,11:54:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-24,11:56:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-24,12:02:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-24,12:17:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-24,12:18:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-24,12:26:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,12:28:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-24,12:28:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-24,12:34:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-24,12:46:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-24,12:47:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-24,12:55:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-24,12:55:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-24,12:57:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-24,12:57:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-24,12:59:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-24,13:02:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Mill Lane,To Go
+2026-11-24,13:05:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-24,13:05:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-24,13:05:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-24,13:10:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-24,13:10:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-24,13:17:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-24,13:23:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,13:25:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-24,13:41:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-24,13:45:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,13:50:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-24,13:52:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-24,13:53:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,13:53:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-24,13:58:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-24,13:59:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,14:01:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-24,14:02:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,14:02:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-24,14:04:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-24,14:05:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,14:09:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-24,14:12:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-24,14:13:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-24,14:17:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,14:18:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-24,14:25:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-24,14:29:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-24,14:53:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-24,15:04:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-24,15:10:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-24,15:15:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-24,15:33:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-24,15:37:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-24,15:40:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-24,16:02:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-24,16:32:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-24,16:46:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-24,16:48:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-25,07:00:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-25,07:00:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-25,07:02:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-25,07:02:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-25,07:03:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-25,07:03:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-25,07:04:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-25,07:04:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-25,07:07:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-25,07:08:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-25,07:10:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-25,07:10:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-25,07:12:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-25,07:13:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-25,07:16:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-25,07:24:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-25,07:27:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,07:34:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-25,07:40:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-25,07:47:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-25,07:50:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-25,07:56:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-25,07:57:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-25,08:09:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-25,08:09:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-25,08:10:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-25,08:13:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-25,08:15:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-25,08:16:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-25,08:27:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-25,08:29:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-25,08:31:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-25,08:31:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-25,08:33:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-25,08:36:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,08:36:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-25,08:39:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,08:39:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-25,08:41:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-25,08:45:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-25,08:46:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-25,08:46:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-25,08:47:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-25,08:50:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-25,08:50:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-25,08:52:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-25,08:56:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-25,08:57:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-25,08:57:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-25,09:02:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-25,09:12:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-25,09:13:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-25,09:18:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-25,09:21:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-25,09:25:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-25,09:25:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-25,09:27:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-25,09:27:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-25,09:29:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-25,09:29:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-25,09:31:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-25,09:33:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-25,09:34:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-25,09:37:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-25,09:38:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-25,09:40:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-25,09:45:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-25,09:47:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,09:52:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-25,09:54:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-25,09:59:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-25,10:02:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-25,10:05:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,10:05:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-25,10:07:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-25,10:08:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-25,10:10:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-25,10:11:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-25,10:14:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-25,10:17:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-25,10:18:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-25,10:18:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-25,10:19:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-25,10:20:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-25,10:23:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-25,10:24:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,10:25:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,10:29:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-25,10:30:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-25,10:31:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-25,10:32:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-25,10:32:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-25,10:33:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-25,10:33:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-25,10:36:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,10:37:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-25,10:44:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-25,10:44:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-25,10:45:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-25,10:45:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-25,10:45:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-25,10:52:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-25,10:52:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-25,10:52:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-25,10:53:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,10:54:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-25,10:54:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-25,10:56:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,10:56:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-25,10:57:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-25,11:09:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-25,11:09:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-25,11:12:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Station Road,To Go
+2026-11-25,11:14:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-25,11:16:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-25,11:19:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-25,11:20:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-25,11:22:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-25,11:22:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-25,11:22:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-25,11:22:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-25,11:24:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-25,11:27:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-25,11:27:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-25,11:28:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-25,11:29:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-25,11:30:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-25,11:40:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-25,11:43:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-25,11:46:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-25,11:47:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-25,11:54:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-25,11:57:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-25,11:59:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-25,12:00:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-25,12:09:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,12:09:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-25,12:12:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-25,12:13:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-25,12:22:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-25,12:30:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-25,12:35:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-25,12:37:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-25,12:40:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-25,12:40:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-25,12:42:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-25,12:49:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-25,12:50:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-25,12:58:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-25,13:03:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-25,13:06:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-25,13:16:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-25,13:29:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-25,13:29:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-25,13:33:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-25,13:39:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-25,13:40:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-25,13:59:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-25,14:00:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-25,14:15:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-25,14:22:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-25,14:22:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-25,14:29:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-25,14:31:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-25,14:42:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-25,14:54:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-25,15:07:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-25,15:14:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-25,15:16:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-25,15:16:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-25,15:30:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-25,15:41:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-25,15:44:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-25,15:50:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-25,16:50:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-26,07:00:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-26,07:01:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-26,07:02:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-26,07:02:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-26,07:06:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,07:08:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-26,07:12:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,07:13:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-26,07:15:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,07:18:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,07:18:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,07:20:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,07:20:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-26,07:20:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-26,07:21:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-26,07:22:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-26,07:22:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,07:23:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,07:23:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-26,07:23:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-26,07:24:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-26,07:25:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-26,07:26:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,07:27:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-26,07:28:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-26,07:28:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-26,07:33:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,07:39:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-26,07:39:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-26,07:40:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-26,07:40:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-26,07:42:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-26,07:45:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,07:49:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-26,07:49:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-26,07:50:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,07:50:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,07:50:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-26,07:53:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-26,07:54:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-26,07:55:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-26,08:01:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-26,08:02:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,08:02:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-26,08:03:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-26,08:03:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-26,08:04:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-26,08:09:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-26,08:11:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,08:17:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-26,08:19:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-26,08:23:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-26,08:24:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-26,08:28:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-26,08:28:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,08:28:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,08:29:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-26,08:30:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-26,08:32:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-26,08:33:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-26,08:35:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-26,08:37:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-26,08:40:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,08:41:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,08:43:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-26,08:45:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-26,08:45:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-26,08:45:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-26,08:46:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-26,08:47:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-26,08:50:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-26,08:53:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-26,09:03:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,09:04:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-26,09:07:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-26,09:08:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,09:09:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-26,09:11:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-26,09:14:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-26,09:15:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-26,09:15:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-26,09:15:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,09:16:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-26,09:17:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,09:18:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,09:20:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,09:21:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-26,09:24:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,09:26:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-26,09:27:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-26,09:27:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-26,09:30:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-26,09:30:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-26,09:31:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-26,09:32:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-26,09:40:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,09:40:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-26,09:46:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-26,09:48:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,09:50:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-26,09:51:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-26,09:52:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-26,09:55:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,09:55:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-26,09:55:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,09:56:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-26,10:02:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-26,10:02:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-26,10:02:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-26,10:04:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-26,10:06:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-26,10:08:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-26,10:12:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-26,10:13:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-26,10:16:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-26,10:16:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-26,10:19:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-26,10:19:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,10:20:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-26,10:24:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,10:25:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-26,10:32:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-26,10:34:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,10:36:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,10:38:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,10:38:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-26,10:39:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-26,10:40:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,10:45:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,10:46:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,10:46:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-26,10:48:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-26,10:53:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-26,10:55:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-26,10:55:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-26,10:57:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-26,11:05:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-26,11:06:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-26,11:07:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-26,11:07:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-26,11:15:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-26,11:17:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-26,11:18:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-26,11:22:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-26,11:23:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,11:33:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-26,11:37:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,11:37:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,11:37:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-26,11:39:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,11:42:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-26,11:44:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-26,11:46:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-26,11:56:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-26,11:56:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,11:58:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,11:58:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-26,11:59:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-26,12:02:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-26,12:04:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-26,12:05:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-26,12:08:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-26,12:15:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-26,12:18:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-26,12:18:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,12:18:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-26,12:23:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-26,12:25:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,12:30:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,12:36:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,12:36:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-26,12:40:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Mill Lane,To Go
+2026-11-26,12:45:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-26,12:47:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-26,12:49:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,12:49:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-26,12:52:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-26,12:55:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,13:05:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-26,13:06:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-26,13:06:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-26,13:09:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,13:10:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,13:15:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-26,13:29:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,13:29:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,13:36:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,13:37:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,13:38:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,13:38:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-26,13:38:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-26,13:41:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,13:49:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-26,13:53:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-26,13:56:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-26,13:58:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-26,14:05:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-26,14:06:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-26,14:07:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-26,14:08:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,14:17:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,14:22:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,14:23:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,14:24:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,14:28:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,14:29:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,14:30:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-26,14:31:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-26,14:33:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-26,14:33:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-26,14:37:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-26,14:47:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-26,14:51:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-26,15:26:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,15:51:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-26,15:57:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-26,16:01:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Mill Lane,For Here
+2026-11-26,16:17:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-26,16:17:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-26,16:52:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-27,07:01:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-27,07:04:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,07:06:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-27,07:10:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-27,07:11:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-27,07:11:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-27,07:14:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-27,07:15:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-27,07:17:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-27,07:19:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,07:21:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-27,07:23:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,07:24:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,07:26:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,07:27:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-27,07:41:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-27,07:42:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-27,07:44:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-27,07:44:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,07:50:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-27,07:53:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,07:56:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-27,08:01:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-27,08:02:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-27,08:05:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-27,08:10:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,08:10:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-27,08:18:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-27,08:21:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-27,08:22:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,08:24:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,08:26:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-27,08:26:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,08:27:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-27,08:29:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-27,08:32:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-27,08:33:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-27,08:34:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-27,08:35:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-27,08:36:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,08:41:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-27,08:45:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,08:46:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-27,08:49:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,08:52:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,08:55:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,08:59:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-27,09:05:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-27,09:06:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-27,09:08:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,09:10:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-27,09:10:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-27,09:12:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-27,09:12:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,09:13:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-27,09:15:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-27,09:20:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-27,09:20:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-27,09:22:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,09:22:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-27,09:24:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-27,09:25:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-27,09:31:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,09:31:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-27,09:33:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-27,09:33:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-27,09:35:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-27,09:35:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-27,09:37:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-27,09:38:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,09:38:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-27,09:47:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-27,09:47:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,09:47:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,09:49:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-27,09:51:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-27,09:51:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,09:55:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,09:57:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-27,09:57:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-27,09:58:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,09:59:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-27,09:59:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-27,10:00:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-27,10:01:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,10:02:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,10:02:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-27,10:04:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-27,10:12:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,10:14:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-27,10:15:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,10:17:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-27,10:17:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,10:17:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-27,10:18:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,10:19:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-27,10:22:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-27,10:22:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,10:24:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-27,10:26:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-27,10:26:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,10:26:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-27,10:27:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-27,10:29:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-27,10:32:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-27,10:35:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-27,10:38:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,10:42:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-27,10:43:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-27,10:45:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-27,10:49:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,10:57:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-27,11:00:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-27,11:04:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-27,11:05:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,11:06:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,11:07:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,11:08:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-27,11:09:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-27,11:09:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,11:13:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-27,11:14:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,11:14:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-27,11:14:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-27,11:15:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-27,11:15:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-27,11:19:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,11:19:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-27,11:22:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,11:23:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,11:24:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-27,11:25:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-27,11:26:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-27,11:27:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-27,11:28:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-27,11:28:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-27,11:30:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-27,11:31:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-27,11:38:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,11:39:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-27,11:41:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-27,11:44:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-27,11:46:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-27,11:47:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-27,11:49:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-27,11:53:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-27,11:53:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-27,11:55:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,11:57:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-27,12:00:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-27,12:04:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,12:11:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-27,12:14:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-27,12:18:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-27,12:24:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-27,12:27:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-27,12:28:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,12:31:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-27,12:40:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-27,12:44:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,12:44:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-27,12:44:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-27,12:47:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-27,12:47:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-27,13:01:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-27,13:05:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-27,13:11:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-27,13:19:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-27,13:23:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,13:31:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-27,13:44:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-27,13:48:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-27,13:53:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-27,13:53:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-27,13:53:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-27,13:55:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-27,14:05:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-27,14:08:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-27,14:32:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-27,14:39:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Mill Lane,To Go
+2026-11-27,14:39:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-27,14:42:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-27,14:49:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,15:00:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,15:11:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-27,15:13:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,15:16:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-27,15:16:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-27,15:20:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-27,15:54:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-27,15:56:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,15:59:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-27,16:04:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-27,16:20:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Mill Lane,For Here
+2026-11-27,16:48:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-27,16:59:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-28,07:02:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-28,07:04:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-28,07:04:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-28,07:05:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-28,07:06:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-28,07:08:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-28,07:08:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,07:12:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-28,07:12:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,07:13:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-28,07:14:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-28,07:14:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-28,07:15:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,07:20:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-28,07:21:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,07:22:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,07:23:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-28,07:26:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,07:31:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-28,07:31:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-28,07:31:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-28,07:34:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-28,07:34:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,07:35:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-28,07:37:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-28,07:39:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-28,07:39:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,07:40:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Mill Lane,For Here
+2026-11-28,07:40:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,07:41:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-28,07:42:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-28,07:45:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Station Road,To Go
+2026-11-28,07:45:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-28,07:46:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-28,07:48:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-28,07:48:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-28,07:51:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,07:51:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-28,07:52:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-28,07:52:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,07:53:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,07:54:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,07:54:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,07:56:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,07:58:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,07:59:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-28,08:01:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-28,08:02:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-28,08:05:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,08:05:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-28,08:08:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,08:09:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-28,08:10:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-28,08:12:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-28,08:13:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-28,08:14:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,08:16:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,08:16:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-28,08:18:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-28,08:19:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,08:22:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,08:22:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-28,08:23:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,08:23:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,08:28:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-28,08:30:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-28,08:32:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-28,08:32:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,08:33:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-28,08:33:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-28,08:35:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,08:36:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-28,08:36:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,08:37:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-28,08:37:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-28,08:40:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-28,08:42:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-28,08:44:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-28,08:47:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-28,08:48:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-28,08:51:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-28,08:53:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,08:54:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-28,08:55:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,08:55:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-28,08:55:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-28,08:59:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-28,09:00:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-28,09:00:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,09:00:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,09:02:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-28,09:03:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-28,09:04:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-28,09:04:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,09:04:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,09:09:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,09:10:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,09:17:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,09:17:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,09:18:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-28,09:19:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-28,09:24:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,09:30:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,09:37:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,09:38:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Mill Lane,For Here
+2026-11-28,09:38:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,09:43:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-28,09:44:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,09:44:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-28,09:45:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,09:45:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-28,09:48:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Station Road,For Here
+2026-11-28,09:51:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,09:52:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-28,09:52:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-28,09:57:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-28,10:01:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,10:03:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Mill Lane,To Go
+2026-11-28,10:05:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-28,10:10:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,10:11:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-28,10:12:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-28,10:13:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-28,10:13:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-28,10:13:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-28,10:16:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-28,10:22:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,10:22:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-28,10:23:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,10:27:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,10:34:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-28,10:38:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-28,10:41:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-28,10:43:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,10:43:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-28,10:44:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-28,10:46:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Mill Lane,For Here
+2026-11-28,10:46:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-28,10:51:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-28,10:54:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-28,10:55:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,10:56:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-28,10:57:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-28,10:58:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-28,10:59:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,11:03:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,11:07:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-28,11:11:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-28,11:12:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,11:13:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,11:14:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-28,11:15:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-28,11:16:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,11:16:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,11:17:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-28,11:22:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-28,11:22:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-28,11:23:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,11:23:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-28,11:24:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-28,11:25:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-28,11:25:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-28,11:26:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-28,11:28:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-28,11:28:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,11:28:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-28,11:28:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,11:29:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-28,11:29:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-28,11:29:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,11:30:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-28,11:33:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-28,11:34:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,11:35:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-28,11:35:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,11:36:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,11:37:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-28,11:38:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-28,11:39:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-28,11:44:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,11:44:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-28,11:45:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-28,11:49:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-28,11:49:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-28,11:55:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,11:56:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,11:58:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-28,11:58:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-28,11:58:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-28,11:59:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-28,12:02:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-28,12:03:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-28,12:03:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,12:04:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,12:04:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,12:09:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,12:09:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-28,12:10:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,12:10:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,12:14:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-28,12:17:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-28,12:23:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-28,12:25:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-28,12:29:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,12:31:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,12:33:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-28,12:36:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,12:38:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-28,12:42:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-28,12:42:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,12:47:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,12:49:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-28,12:51:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Station Road,To Go
+2026-11-28,12:51:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-28,12:55:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-28,13:02:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-28,13:07:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-28,13:14:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,13:15:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,13:15:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,13:21:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-28,13:22:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,13:25:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-28,13:33:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-28,13:36:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-28,13:40:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,13:44:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,13:45:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-28,13:46:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,13:51:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-28,13:51:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-28,13:53:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-28,13:53:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,13:54:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-28,13:55:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,13:59:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,14:11:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,14:21:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,14:25:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,14:25:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-28,14:32:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-28,14:32:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-28,14:35:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,14:36:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-28,14:36:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-28,14:38:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-28,14:44:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-28,14:46:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,14:54:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-28,14:55:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-28,14:56:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,15:04:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Mill Lane,To Go
+2026-11-28,15:13:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-28,15:22:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,15:26:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-28,15:32:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-28,15:41:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Mill Lane,For Here
+2026-11-28,16:16:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Station Road,For Here
+2026-11-28,16:21:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-29,07:00:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-29,07:00:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-29,07:02:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-29,07:03:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-29,07:03:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,07:04:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-29,07:10:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-29,07:11:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-29,07:13:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-29,07:14:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,07:14:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-29,07:17:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-29,07:20:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,07:22:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-29,07:24:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-29,07:25:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-29,07:25:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-29,07:26:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-29,07:28:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-29,07:31:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-29,07:35:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,07:37:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-29,07:37:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,07:37:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-29,07:48:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,07:48:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-29,07:51:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-29,07:52:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-29,07:52:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-29,07:54:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-29,07:54:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-29,07:58:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,08:00:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-29,08:06:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-29,08:09:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-29,08:09:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-29,08:09:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-29,08:12:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,08:12:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-29,08:12:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,08:12:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,08:13:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-29,08:15:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-29,08:18:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,08:18:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-29,08:20:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-29,08:26:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-29,08:34:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,08:35:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,08:35:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-29,08:36:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,08:36:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-29,08:43:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-29,08:45:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-29,08:46:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-29,08:51:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-29,08:51:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,08:52:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-29,08:53:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-29,08:56:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-29,09:00:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-29,09:02:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-29,09:09:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,09:12:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-29,09:12:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-29,09:15:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,09:17:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-29,09:19:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,09:21:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,09:23:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-29,09:24:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-29,09:25:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,09:26:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-29,09:27:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-29,09:29:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-29,09:34:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-29,09:35:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-29,09:35:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,09:37:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-29,09:42:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-29,09:42:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-29,09:42:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Mill Lane,To Go
+2026-11-29,09:44:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-29,09:46:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,09:48:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-29,09:51:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,09:52:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-29,09:57:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-29,09:58:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-29,09:59:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-29,10:02:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-29,10:02:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Station Road,To Go
+2026-11-29,10:05:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-29,10:05:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,10:05:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-29,10:07:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-29,10:08:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-29,10:08:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-29,10:13:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-29,10:18:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Mill Lane,For Here
+2026-11-29,10:25:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,10:29:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,10:30:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-29,10:33:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-29,10:33:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Mill Lane,For Here
+2026-11-29,10:34:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-29,10:35:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-29,10:36:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Mill Lane,To Go
+2026-11-29,10:36:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-29,10:37:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,10:41:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,10:42:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,10:43:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-29,10:43:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-29,10:44:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Mill Lane,To Go
+2026-11-29,10:49:00,Europe/London,Bakery,Croissant (Take Out)(Hot),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,10:50:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Cold),1,Regular,£3.00,Station Road,For Here
+2026-11-29,10:50:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-29,10:52:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-29,10:53:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,10:53:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-29,10:54:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-29,10:54:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,11:00:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Mill Lane,For Here
+2026-11-29,11:09:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-29,11:09:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-29,11:10:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Station Road,To Go
+2026-11-29,11:13:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-29,11:13:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-29,11:14:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,11:16:00,Europe/London,Bakery,Sourdough Loaf,1,Half,£2.70,Station Road,To Go
+2026-11-29,11:17:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Mill Lane,To Go
+2026-11-29,11:19:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-29,11:20:00,Europe/London,Bakery,Cheese Scone (Eat In)(Cold),1,Regular,£3.12,Station Road,For Here
+2026-11-29,11:21:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-29,11:23:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-29,11:23:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-29,11:29:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Hot),1,Regular,£2.50,Mill Lane,To Go
+2026-11-29,11:33:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-29,11:34:00,Europe/London,Bakery,Pain au Chocolat (Take Out)(Cold),1,Regular,£2.50,Station Road,To Go
+2026-11-29,11:38:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,11:40:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-29,11:40:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,11:42:00,Europe/London,Bakery,Pain au Chocolat (Eat In)(Hot),1,Regular,£3.00,Mill Lane,For Here
+2026-11-29,11:42:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-29,11:45:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,11:47:00,Europe/London,Bakery,Sausage Roll (Take Out)(Hot),1,Regular,£3.00,Station Road,To Go
+2026-11-29,11:48:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,11:49:00,Europe/London,Bakery,Croissant (Take Out)(Cold),1,Regular,£2.20,Station Road,To Go
+2026-11-29,11:49:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,11:49:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,11:51:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Mill Lane,For Here
+2026-11-29,11:51:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Mill Lane,For Here
+2026-11-29,11:52:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Mill Lane,For Here
+2026-11-29,11:56:00,Europe/London,Bakery,Croissant (Eat In)(Hot),1,Regular,£2.64,Station Road,For Here
+2026-11-29,11:58:00,Europe/London,Bakery,Croissant (Eat In)(Cold),1,Regular,£2.64,Station Road,For Here
+2026-11-29,12:00:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Mill Lane,To Go
+2026-11-29,12:04:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Mill Lane,To Go
+2026-11-29,12:05:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-29,12:07:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Mill Lane,To Go
+2026-11-29,12:11:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Mill Lane,For Here
+2026-11-29,12:14:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-29,12:28:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Station Road,For Here
+2026-11-29,12:35:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,12:45:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,12:47:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Station Road,To Go
+2026-11-29,12:56:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-29,13:07:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Mill Lane,For Here
+2026-11-29,13:08:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,13:09:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,13:19:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Hot),1,Regular,£3.20,Station Road,To Go
+2026-11-29,13:26:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-29,13:31:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,13:33:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,13:35:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,13:42:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-29,13:49:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-29,13:50:00,Europe/London,Bakery,Sourdough Loaf,1,Whole,£4.80,Mill Lane,To Go
+2026-11-29,14:02:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,14:08:00,Europe/London,Bakery,Sausage Roll (Eat In)(Hot),1,Regular,£3.60,Station Road,For Here
+2026-11-29,14:09:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Cold),1,Regular,£3.84,Station Road,For Here
+2026-11-29,14:12:00,Europe/London,Bakery,Seeded Rye,1,Half,£2.90,Station Road,To Go
+2026-11-29,14:14:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,14:15:00,Europe/London,Bakery,Sausage Roll (Eat In)(Cold),1,Regular,£3.60,Mill Lane,For Here
+2026-11-29,14:18:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,14:23:00,Europe/London,Bakery,Sausage Roll (Take Out)(Cold),1,Regular,£3.00,Station Road,To Go
+2026-11-29,14:25:00,Europe/London,Bakery,Seeded Rye,1,Whole,£5.20,Station Road,To Go
+2026-11-29,14:39:00,Europe/London,Bakery,Cinnamon Bun (Eat In)(Hot),1,Regular,£3.84,Station Road,For Here
+2026-11-29,15:07:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Mill Lane,To Go
+2026-11-29,15:10:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-29,15:22:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
+2026-11-29,15:29:00,Europe/London,Bakery,Cheese Scone (Eat In)(Hot),1,Regular,£3.12,Mill Lane,For Here
+2026-11-29,15:47:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Mill Lane,To Go
+2026-11-29,15:50:00,Europe/London,Bakery,Cinnamon Bun (Take Out)(Cold),1,Regular,£3.20,Station Road,To Go
+2026-11-29,16:25:00,Europe/London,Bakery,Cheese Scone (Take Out)(Hot),1,Regular,£2.60,Mill Lane,To Go
+2026-11-29,16:31:00,Europe/London,Bakery,Cheese Scone (Take Out)(Cold),1,Regular,£2.60,Station Road,To Go
