@@ -9,16 +9,14 @@
   <img alt="Agent Skills" src="https://img.shields.io/badge/format-Agent%20Skills-87e000?labelColor=010d1f">
 </p>
 
-# Bakery skills
-
 Agent Skills for independent bakeries and bakery chains. Each one works on files a bakery already has, like till exports and order sheets, and runs on your own computer.
 
 ## Skills
 
 | Skill | Status | What it does |
 |---|---|---|
-| **[`till-tidy`](till-tidy/)** | ready | Folds the eat-in / take-out and hot / cold copies of each product that UK VAT rules create on the till. Gives true sales per product, per shop, per day and per hour. |
-| `order-vs-till` | next | Checks each shop's standing order against what the till actually sold. |
+| **[till‑tidy](till-tidy/)** | ready | Folds the eat-in / take-out and hot / cold copies of each product that UK VAT rules create on the till. Gives true sales per product, per shop, per day and per hour. |
+| order‑vs‑till | next | Checks each shop's standing order against what the till actually sold. |
 
 ## What till-tidy does
 
